@@ -127,5 +127,6 @@ Every AI model—from a simple bigram matrix to a modern Large Language Model (L
 
 ---
 
-## 🙏 Acknowledgments
+## 🙏 Acknowledgments 
 * Dataset (`names.txt`) sourced from [Andrej Karpathy's makemore](https://github.com) neural network series.
+
